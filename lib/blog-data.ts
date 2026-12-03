@@ -889,7 +889,7 @@ export function getRelatedPosts(slug: string, limit = 3): BlogPost[] {
   }
 
   return related.slice(0, limit);
-
+}
 
 
 blogPosts.unshift({
